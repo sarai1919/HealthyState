@@ -1,219 +1,974 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-  <meta name="description" content="smoothies y ensaldas ricos, saludables, frescos y rápidos">
-  <meta name="keywords" content="rico y saludable">
-  <meta name="author" content="John Doe">
+  <!-- HEALTHYSTATE -->
+  <meta charset="UTF-8">
+
+  <meta name="description" content="Smoothies, ensaladas y sándwiches ricos, saludables, frescos y rápidos.">
+
+  <meta name="keywords" content="HealthyState, smoothies, ensaladas, comida saludable, jugos naturales, alimentos frescos, sándwiches, productos locales">
+
+  <meta name="author" content="HealthyState">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Zen+Loop:ital@0;1&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Zen+Loop:ital@0;1&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="css/style.css">
+  <!-- FUENTES -->
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Loop:ital@0;1&display=swap" rel="stylesheet">
 
-<script src="https://unpkg.com/lucide@latest" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Zen+Loop:ital@0;1&display=swap" rel="stylesheet">
 
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
 
-  <title>HEALTHYSTATE | Comida y bebidas saludables al instante
-</title>
+  <!-- LUCIDE ICONS -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
+  <title>HEALTHYSTATE | Comida y bebidas saludables al instante</title>
 
 </head>
-<!--Aqui inicia el desarrollo del cuerpo de la Página-->
 
 <body>
-<!--ENCABEZADO DE LA PÁGINA-->
+
+<!-- ENCABEZADO DE LA PÁGINA -->
 <header class="header-healthystate">
-   <div class="container header-inner">
-      <a href="#inicio" class="logo">
-        <img src="img/logo.jpg " alt="logo de healthystate">
-      </a>
 
+  <div class="container header-inner">
 
-      <nav class="main-nav">
-        <ul>
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#productos">Productos</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#oferta">Oferta</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
-        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero hacer un pedido.')">
-          <i data-lucide="message-circle"></i> Pedir ahora
-        </button>
-      </nav>
+    <a href="#inicio" class="logo">
+      <img src="img/logo.jpg" alt="Logo de HealthyState">
+    </a>
 
+    <nav class="main-nav" id="mobile-menu">
 
-      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">☰</button>
-    </div>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#oferta">Oferta</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
 
+      <button
+        type="button"
+        class="btn primary"
+        onclick="openWhatsApp('Hola, quiero hacer un pedido en HealthyState.')"
+      >
+        <i data-lucide="message-circle"></i>
+        Pedir ahora
+      </button>
+
+    </nav>
+
+    <button
+      id="menu-toggle"
+      class="menu-toggle"
+      type="button"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+    >
+      ☰
+    </button>
+
+  </div>
 
 </header>
-    
-    <!------INICIO DEL CONTENIDO PRINCIPAL DE LA PÁGINA------>
-
-    <main>
-
-        <!--HERO-->
-           <section id="inicio" class="container hero-section">
-      <div class="hero-content fade-in-up">
-        <p class="eyebrow">Smoothies HealthyState · Ensaladas HealthyState Sándwiches · HealthyState · Productos locales</p>
-        <h1 class="hero-title">Siempre fresco</h1>
-        <p class="hero-subtitle">
-          Pídelo para llevar y sigue con tu día sintiéndote al cien en HealthyState.</p>
-        <a href="#menu" class="btn btn-coffee hero-cta">
-          Descubre nuestros productos ricos y frescos <i data-lucide="arrow-right" class="icon-sm"></i>
-        </a>
-      </div>
 
 
-      <div class="hero-media">
-        <div class="hero-backdrop" aria-hidden="true"></div>
-        <img
-          src="img/hero.jpg" 
-          alt="Imagén de fondo para la sección del hero de HealthyState"
-          width="1600"
-          height="1104"
-          class="hero-image"
-        />
-      </div>
-    </section>
-
- 
-    <!-- AQUÍ VA A AGREGAR ALGO SOBRE NOSOTROS, MISIÓN, VISIÓN--> 
-     
-       <section id="nosotros" class="about-section">
-      <div class="container about-grid">
-        <img
-          src="img/nosotros.jpg"
-          alt="Menú rico y saludable te hace sentir bien por dentro y por fuera."
-          loading="lazy"
-          width="1008"
-          height="1200"
-          class="about-image"
-        />
-        <div>
-          <p class="eyebrow text-sand">Nosotros</p>
-          <h2 class="section-title">Orgullosamente mexicanos</h2>
-          <p class="about-text">
-            HealthyState comenzó como un pequeño emprendimiento con una idea sencilla: servir nuestros productos ricos y frescos de manera sencilla y rápida.
-          </p>
-          <p class="about-text">
-            Empresa socialmente responsable.
-          </p>
-        </div>
-      </div>
-    </section>
-    
-    
-    
-    
-    
-    <!-- AQUÍ VA NUESTROS PRODUCTOS - SERVICIOS, etc-->
-
-    <section id="menu" class="container menu-section">
-      <div class="section-header-center">
-        <p class="eyebrow">Nuestros Productos</p>
-        <h2 class="section-title">Nuestros productos son realizados al momento y totalmente frescos</h2>
-        <p class="muted-note">Ofrecemos productos saludables que hacen práctico tu día.</p>
-      </div>
-      
-      <!-- A continuación MIS PRODUCTOS -->
+<!-- INICIO DEL CONTENIDO PRINCIPAL -->
+<main>
 
 
-      <!-- PRODUCTO 1- BEBIDAS-->
-      <div class="products-grid">
-        <article class="product-card">
-          <div class="product-image-wrap">
-            <img src="img/s1.jpg" alt="Jugos frescos" loading="lazy" width="816" height="816" />
-          </div>
-          <div class="product-body">
-            <div class="product-header">
-              <h3>bebidas</h3>
-              <span class="product-price">$45</span>
-            </div>
-            <p class="product-desc">Hechos al momento con fruta y verdura 100% fresca, sin nada de azúcar añadida ni conservadores.</p>
-          </div>
-        </article>
+  <!-- HERO -->
+  <section id="inicio" class="container hero-section">
 
-        <!-- PRODUCTO 2- BEBIDAS-->
-          
-        <article class="product-card">
-          <div class="product-image-wrap">
-            <img src="img/s2.jpg" alt="Smoothies HealthyState" loading="lazy" width="816" height="816" />
-          </div>
-          <div class="product-body">
-            <div class="product-header">
-              <h3>bebidas</h3>
-              <span class="product-price">$75</span>
-            </div>
-            <p class="product-desc">Es tu dosis de energía en un vaso. Están hechos con fruta 100% natural, frescos y con ese efecto marmoleado cremosoncon yogurth griego, cero azúcares pesados.</p>
-          </div>
-        </article>
+    <div class="hero-content fade-in-up">
 
-        <!-- PRODUCTO 3- BEBIDAS-->
-         
-        <article class="product-card">
-          <div class="product-image-wrap">
-            <img src="img/s3.jpg" alt="Smoothies de temporada" loading="lazy" width="816" height="816" />
-          </div>
-          <div class="product-body">
-            <div class="product-header">
-              <h3>bebidas</h3>
-              <span class="product-price">$85</span>
-            </div>
-            <p class="product-desc">El Tropical:Súper playero y frutal, combina mango y piña con capas de yogurth.</p>
-          </div>
-        </article>
+      <p class="eyebrow">
+        Smoothies HealthyState · Ensaladas · Sándwiches · Productos locales
+      </p>
 
+      <h1 class="hero-title">
+        Siempre fresco
+      </h1>
 
+      <p class="hero-subtitle">
+        Pídelo para llevar y sigue con tu día sintiéndote al cien en HealthyState.
+      </p>
 
-
-
-
-    </div>  
-    </section>
-   
-    
-    
-
-    </main> <!-- FIN DEL CONTENIDO PRINCIPAL DE LA PÁGINA -->
-    
-    
-    <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="#inicio" class="logo logo-light" aria-label="NATIVA CAFÉ, inicio">
-
-        <span class="logo-text">HealthyState</span>
+      <a href="#menu" class="btn btn-coffee hero-cta">
+        Descubre nuestros productos ricos y frescos
+        <i data-lucide="arrow-right" class="icon-sm"></i>
       </a>
 
+    </div>
 
-      <nav class="footer-nav" aria-label="Navegación pie de página">
-        <a href="#inicio">Inicio</a>
-        <a href="#productos">Nosotros</a>
-        <a href="#menu">Menú</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
+    <div class="hero-media">
+
+      <div class="hero-backdrop" aria-hidden="true"></div>
+
+      <img
+        src="img/hero.jpg"
+        alt="Productos frescos y saludables de HealthyState"
+        width="1600"
+        height="1104"
+        class="hero-image"
+      />
+
+    </div>
+
+  </section>
 
 
-      <div class="social-links">
-        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="about-section">
+
+    <div class="container about-grid">
+
+      <img
+        src="img/nosotros.jpg"
+        alt="Productos frescos y saludables de HealthyState"
+        loading="lazy"
+        width="1008"
+        height="1200"
+        class="about-image"
+      />
+
+      <div>
+
+        <p class="eyebrow text-sand">
+          Nosotros
+        </p>
+
+        <h2 class="section-title">
+          Orgullosamente mexicanos
+        </h2>
+
+        <p class="about-text">
+          HealthyState comenzó como un pequeño emprendimiento con una idea sencilla: servir nuestros productos ricos y frescos de manera sencilla y rápida.
+        </p>
+
+        <p class="about-text">
+          Nos enfocamos en ofrecer alimentos y bebidas preparados al momento, con ingredientes frescos y opciones prácticas para quienes buscan cuidar su alimentación sin dejar de disfrutar.
+        </p>
+
+        <p class="about-text">
+          Somos una empresa socialmente responsable que busca promover hábitos saludables y apoyar el consumo de productos locales.
+        </p>
+
       </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PRODUCTOS -->
+  <section id="menu" class="container menu-section">
+
+    <div class="section-header-center">
+
+      <p class="eyebrow">
+        Nuestros productos
+      </p>
+
+      <h2 class="section-title">
+        Nuestros productos son realizados al momento y totalmente frescos
+      </h2>
+
+      <p class="muted-note">
+        Ofrecemos productos saludables que hacen práctico tu día.
+      </p>
+
     </div>
 
 
-    <p class="copyright">
-      © <span id="current-year"></span> HealthyState. Todos los derechos reservados.
-    </p>
-  </footer>
+    <!-- GRID DE PRODUCTOS -->
+    <div class="products-grid">
 
 
+      <!-- PRODUCTO 1: JUGOS -->
+      <article class="product-card">
+
+        <div class="product-image-wrap">
+
+          <img
+            src="img/s1.jpg"
+            alt="Jugos frescos naturales"
+            loading="lazy"
+            width="816"
+            height="816"
+          />
+
+        </div>
+
+        <div class="product-body">
+
+          <div class="product-header">
+
+            <h3>Jugos naturales</h3>
+
+            <span class="product-price">$45</span>
+
+          </div>
+
+          <p class="product-desc">
+            Elaborados al momento con frutas y verduras frescas, sin azúcar añadida ni conservadores. Una opción natural, refrescante y deliciosa para acompañar tu día.
+          </p>
+
+        </div>
+
+      </article>
 
 
+      <!-- PRODUCTO 2: SMOOTHIES -->
+      <article class="product-card">
 
+        <div class="product-image-wrap">
+
+          <img
+            src="img/s2.jpg"
+            alt="Smoothies de fruta natural HealthyState"
+            loading="lazy"
+            width="816"
+            height="816"
+          />
+
+        </div>
+
+        <div class="product-body">
+
+          <div class="product-header">
+
+            <h3>Smoothies</h3>
+
+            <span class="product-price">$75</span>
+
+          </div>
+
+          <p class="product-desc">
+            Tu dosis de energía en un vaso. Preparados con fruta natural y yogur griego, combinan frescura, cremosidad y un atractivo efecto marmoleado para disfrutar sin complicaciones.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCTO 3: SMOOTHIE TROPICAL -->
+      <article class="product-card">
+
+        <div class="product-image-wrap">
+
+          <img
+            src="img/s3.jpg"
+            alt="Smoothie Tropical de mango y piña"
+            loading="lazy"
+            width="816"
+            height="816"
+          />
+
+        </div>
+
+        <div class="product-body">
+
+          <div class="product-header">
+
+            <h3>Smoothie Tropical</h3>
+
+            <span class="product-price">$85</span>
+
+          </div>
+
+          <p class="product-desc">
+            Una combinación refrescante de mango y piña con una textura cremosa. Disfruta el sabor tropical de frutas naturales, ideal para refrescarte en cualquier momento.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCTO 4: ENSALADA -->
+      <article class="product-card">
+
+        <div class="product-image-wrap">
+
+          <img
+            src="img/e4.jpg"
+            alt="Ensalada fresca con vegetales"
+            loading="lazy"
+            width="816"
+            height="816"
+          />
+
+        </div>
+
+        <div class="product-body">
+
+          <div class="product-header">
+
+            <h3>Ensalada fresca</h3>
+
+            <span class="product-price">$95</span>
+
+          </div>
+
+          <p class="product-desc">
+            Una mezcla de vegetales frescos, ingredientes naturales y complementos deliciosos. Una alternativa ligera, nutritiva y práctica para disfrutar durante tu día.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCTO 5: SÁNDWICH -->
+      <article class="product-card">
+
+        <div class="product-image-wrap">
+
+          <img
+            src="img/sa2.jpg"
+            alt="Sándwich integral saludable"
+            loading="lazy"
+            width="816"
+            height="816"
+          />
+
+        </div>
+
+        <div class="product-body">
+
+          <div class="product-header">
+
+            <h3>Sándwich integral</h3>
+
+            <span class="product-price">$80</span>
+
+          </div>
+
+          <p class="product-desc">
+            Preparado con pan integral, vegetales frescos y deliciosos ingredientes. Perfecto para disfrutar de una comida práctica, completa y llena de sabor.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCTO 6: BOWL DE FRUTAS -->
+      <article class="product-card">
+
+        <div class="product-image-wrap">
+
+          <img
+            src="img/e2.jpg"
+            alt="Bowl de frutas frescas"
+            loading="lazy"
+            width="816"
+            height="816"
+          />
+
+        </div>
+
+        <div class="product-body">
+
+          <div class="product-header">
+
+            <h3>Bowl de frutas</h3>
+
+            <span class="product-price">$70</span>
+
+          </div>
+
+          <p class="product-desc">
+            Una selección de frutas frescas de temporada acompañadas de toppings para darle un toque especial. Una opción colorida, ligera y naturalmente deliciosa.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCTO 7: PRODUCTOS LOCALES -->
+      <article class="product-card">
+
+        <div class="product-image-wrap">
+
+          <img
+            src="img/e4.jpg"
+            alt="Productos locales y naturales"
+            loading="lazy"
+            width="816"
+            height="816"
+          />
+
+        </div>
+
+        <div class="product-body">
+
+          <div class="product-header">
+
+            <h3>Productos locales</h3>
+
+            <span class="product-price">Consultar</span>
+
+          </div>
+
+          <p class="product-desc">
+            Descubre productos elaborados por proveedores locales que comparten nuestra pasión por la calidad, la frescura y el consumo responsable.
+          </p>
+
+        </div>
+
+      </article>
+
+
+    </div>
+
+  </section>
+
+
+  <!-- OFERTA -->
+  <section id="oferta" class="about-section">
+
+    <div class="container about-grid">
+
+      <img
+        src="img/nosotros.jpg"
+        alt="Productos frescos y saludables de HealthyState"
+        loading="lazy"
+        width="1008"
+        height="1200"
+        class="about-image"
+      />
+
+      <div>
+
+        <p class="eyebrow text-sand">
+          Oferta
+        </p>
+
+        <h2 class="section-title">
+          Frescura y sabor para tu día
+        </h2>
+
+        <p class="about-text">
+          En HealthyState encontrarás opciones frescas y prácticas para disfrutar en cualquier momento de tu día.
+        </p>
+
+        <p class="about-text">
+          Descubre nuestros jugos y smoothies preparados al momento con ingredientes naturales, pensados para acompañarte con sabor y frescura.
+        </p>
+
+        <p class="about-text">
+          También podrás disfrutar de ensaladas, sándwiches y otras opciones que harán de tu alimentación una experiencia práctica y deliciosa.
+        </p>
+
+        <a href="#menu" class="btn btn-coffee">
+          Conoce nuestro menú
+          <i data-lucide="arrow-right" class="icon-sm"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios" class="perks-section">
+
+    <div class="container perks-grid">
+
+
+      <!-- BENEFICIO 1 -->
+      <div class="perk-item">
+
+        <span class="perk-icon">
+          <i data-lucide="leaf"></i>
+        </span>
+
+        <h3>Ingredientes frescos</h3>
+
+        <p>
+          Utilizamos ingredientes frescos para preparar productos llenos de sabor.
+        </p>
+
+      </div>
+
+
+      <!-- BENEFICIO 2 -->
+      <div class="perk-item">
+
+        <span class="perk-icon">
+          <i data-lucide="clock"></i>
+        </span>
+
+        <h3>Preparados al momento</h3>
+
+        <p>
+          Cada producto se prepara para ofrecerte frescura en cada consumo.
+        </p>
+
+      </div>
+
+
+      <!-- BENEFICIO 3 -->
+      <div class="perk-item">
+
+        <span class="perk-icon">
+          <i data-lucide="heart"></i>
+        </span>
+
+        <h3>Opciones saludables</h3>
+
+        <p>
+          Alternativas deliciosas que te ayudan a disfrutar de una alimentación más equilibrada.
+        </p>
+
+      </div>
+
+
+      <!-- BENEFICIO 4 -->
+      <div class="perk-item">
+
+        <span class="perk-icon">
+          <i data-lucide="shopping-bag"></i>
+        </span>
+
+        <h3>Práctico para llevar</h3>
+
+        <p>
+          Productos ideales para disfrutar mientras continúas con tus actividades.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="container contact-section">
+
+    <div>
+
+      <p class="eyebrow">
+        Contacto
+      </p>
+
+      <h2 class="section-title">
+        ¡Estamos para ayudarte!
+      </h2>
+
+      <p class="muted-note">
+        Contáctanos para conocer nuestro menú, realizar un pedido o resolver cualquier duda sobre nuestros productos.
+      </p>
+
+      <ul class="contact-list">
+
+        <li>
+          <i data-lucide="leaf" class="contact-icon"></i>
+          Productos frescos
+        </li>
+
+        <li>
+          <i data-lucide="heart" class="contact-icon"></i>
+          Opciones saludables
+        </li>
+
+        <li>
+          <i data-lucide="clock" class="contact-icon"></i>
+          Preparados al momento
+        </li>
+
+        <li>
+          <i data-lucide="message-circle" class="contact-icon"></i>
+          Atención personalizada
+        </li>
+
+      </ul>
+
+
+      <!-- WHATSAPP -->
+      <a
+        href="#"
+        class="btn primary whatsapp-btn"
+        onclick="openWhatsApp('Hola, quiero obtener información sobre HealthyState.'); return false;"
+      >
+
+        <i data-lucide="message-circle" class="icon-sm"></i>
+
+        WhatsApp
+
+      </a>
+
+    </div>
+
+
+    <!-- FORMULARIO -->
+    <form id="contact-form" class="contact-form" novalidate>
+
+
+      <!-- NOMBRE -->
+      <div class="form-group">
+
+        <label for="name">
+          Nombre
+        </label>
+
+        <input
+          id="name"
+          name="name"
+          type="text"
+          placeholder="Escribe tu nombre"
+          maxlength="100"
+          required
+        >
+
+        <p id="error-name" class="error-text" aria-live="polite"></p>
+
+      </div>
+
+
+      <!-- CORREO -->
+      <div class="form-group">
+
+        <label for="email">
+          Correo electrónico
+        </label>
+
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="ejemplo@correo.com"
+          maxlength="255"
+          required
+        >
+
+        <p id="error-email" class="error-text" aria-live="polite"></p>
+
+      </div>
+
+
+      <!-- MENSAJE -->
+      <div class="form-group">
+
+        <label for="message">
+          Mensaje
+        </label>
+
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Escribe tu mensaje..."
+          maxlength="1000"
+          required
+        ></textarea>
+
+        <p id="error-message" class="error-text" aria-live="polite"></p>
+
+      </div>
+
+
+      <!-- BOTÓN -->
+      <button type="submit" class="btn-formulario">
+        Enviar mensaje
+      </button>
+
+      <p id="form-status" class="form-status" role="status" hidden>
+        ¡Gracias por contactarnos!
+      </p>
+
+    </form>
+
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <div class="container footer-inner">
+
+
+    <!-- LOGO -->
+    <a href="#inicio" class="logo logo-light" aria-label="HealthyState, inicio">
+
+      <span class="logo-text">
+        HealthyState
+      </span>
+
+    </a>
+
+
+    <!-- NAVEGACIÓN -->
+    <nav class="footer-nav" aria-label="Navegación pie de página">
+
+      <a href="#inicio">Inicio</a>
+
+      <a href="#menu">Productos</a>
+
+      <a href="#nosotros">Nosotros</a>
+
+      <a href="#oferta">Oferta</a>
+
+      <a href="#beneficios">Beneficios</a>
+
+      <a href="#contacto">Contacto</a>
+
+    </nav>
+
+
+    <!-- REDES SOCIALES -->
+    <div class="social-links">
+
+      <a
+        href="https://www.instagram.com/laa._ssaa?avpt=aW54ZzFzaDYzcnJm&utm_source=qr"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram"
+      >
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a
+        href="https://www.facebook.com/share/1FVEPvWTfk/?mibextid=wwXIfr"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Facebook"
+      >
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+
+      <a
+        href="https://www.facebook.com/share/1Fj3vRP2YF/?mibextid=wwXIfr"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="TikTok"
+      >
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <!-- COPYRIGHT -->
+  <p class="copyright">
+    ©️ <span id="current-year"></span> HealthyState. Todos los derechos reservados.
+  </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="js/script.js"></script>
+
+
+<script>
+
+  // INICIALIZAR ICONOS LUCIDE
+  lucide.createIcons();
+
+
+  // AÑO AUTOMÁTICO DEL COPYRIGHT
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+
+
+  // MENÚ PARA CELULAR
+  const menuToggle = document.getElementById("menu-toggle");
+
+  const mobileMenu = document.getElementById("mobile-menu");
+
+
+  if (menuToggle && mobileMenu) {
+
+    menuToggle.addEventListener("click", function () {
+
+      const isOpen = mobileMenu.classList.toggle("active");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Cerrar menú" : "Abrir menú"
+      );
+
+      menuToggle.innerHTML = isOpen ? "✕" : "☰";
+
+    });
+
+
+    // CERRAR MENÚ AL SELECCIONAR UNA OPCIÓN
+    mobileMenu.querySelectorAll("a").forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        mobileMenu.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.setAttribute("aria-label", "Abrir menú");
+
+        menuToggle.innerHTML = "☰";
+
+      });
+
+    });
+
+  }
+
+
+  // WHATSAPP
+  function openWhatsApp(message) {
+
+    // COLOCA AQUÍ EL NÚMERO DE WHATSAPP DE HEALTHYSTATE
+    // Ejemplo: 525512345678
+    const phoneNumber = "";
+
+    if (!phoneNumber) {
+
+      alert("El número de WhatsApp todavía no está configurado.");
+
+      return;
+
+    }
+
+    const url =
+      "https://wa.me/" +
+      phoneNumber +
+      "?text=" +
+      encodeURIComponent(message);
+
+    window.open(url, "_blank");
+
+  }
+
+
+  // FORMULARIO DE CONTACTO
+  const contactForm = document.getElementById("contact-form");
+
+
+  if (contactForm) {
+
+    contactForm.addEventListener("submit", function (event) {
+
+      event.preventDefault();
+
+
+      // OBTENER DATOS
+      const name = document.getElementById("name").value.trim();
+
+      const email = document.getElementById("email").value.trim();
+
+      const message = document.getElementById("message").value.trim();
+
+
+      // OBTENER ELEMENTOS DE ERROR
+      const errorName = document.getElementById("error-name");
+
+      const errorEmail = document.getElementById("error-email");
+
+      const errorMessage = document.getElementById("error-message");
+
+      const formStatus = document.getElementById("form-status");
+
+
+      // LIMPIAR ERRORES
+      errorName.textContent = "";
+
+      errorEmail.textContent = "";
+
+      errorMessage.textContent = "";
+
+      formStatus.hidden = true;
+
+
+      let valid = true;
+
+
+      // VALIDAR NOMBRE
+      if (name === "") {
+
+        errorName.textContent =
+          "Por favor, escribe tu nombre.";
+
+        valid = false;
+
+      }
+
+
+      // VALIDAR CORREO
+      const emailPattern =
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+
+      if (email === "") {
+
+        errorEmail.textContent =
+          "Por favor, escribe tu correo electrónico.";
+
+        valid = false;
+
+      } else if (!emailPattern.test(email)) {
+
+        errorEmail.textContent =
+          "Escribe un correo electrónico válido.";
+
+        valid = false;
+
+      }
+
+
+      // VALIDAR MENSAJE
+      if (message === "") {
+
+        errorMessage.textContent =
+          "Por favor, escribe tu mensaje.";
+
+        valid = false;
+
+      }
+
+
+      // SI HAY ERRORES, DETENER
+      if (!valid) {
+
+        return;
+
+      }
+
+
+      // PREPARAR MENSAJE DE WHATSAPP
+      const whatsappMessage =
+        "Hola, soy " + name +
+        ". Mi correo es " + email +
+        ". Mi mensaje es: " + message;
+
+
+      // ENVIAR MENSAJE
+      openWhatsApp(whatsappMessage);
+
+    });
+
+  }
+
+</script>
 
 </body>
 </html>
